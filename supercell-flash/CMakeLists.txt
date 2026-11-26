@@ -34,3 +34,4 @@ set_target_properties(${TARGET} PROPERTIES
 
 # setup project
 wk_project_setup(${TARGET})
+wk_include_flatbuffers()
