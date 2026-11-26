@@ -2,8 +2,8 @@
 
 #include "DisplayObject.h"
 #include "core/math/color_rgba.h"
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/TextFields_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/TextFields_generated.h"
 #include "flash/types/SWFString.hpp"
 
 #include <bitset>

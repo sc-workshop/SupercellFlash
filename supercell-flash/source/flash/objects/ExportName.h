@@ -1,7 +1,7 @@
 #pragma once
 
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/ExportNames_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/ExportNames_generated.h"
 #include "flash/types/SWFContainer.hpp"
 #include "flash/types/SWFString.hpp"
 

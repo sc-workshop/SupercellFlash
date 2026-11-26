@@ -3,8 +3,8 @@
 #include "SupercellSWF2.h"
 #include "core/algorithm/find.hpp"
 #include "core/asset_manager/asset_manager.h"
-#include "flash/SC2/ExternalMatrixBank_generated.h"
-#include "flash/SC2/Header_generated.h"
+#include "flash/generated/sc2/ExternalMatrixBank_generated.h"
+#include "flash/generated/sc2/Header_generated.h"
 #include "flash/flash_tags.h"
 
 #include <cmath>

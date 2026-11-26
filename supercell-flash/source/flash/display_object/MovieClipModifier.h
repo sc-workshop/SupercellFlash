@@ -1,8 +1,8 @@
 #pragma once
 
 #include "DisplayObject.h"
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/MovieClipModifiers_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/MovieClipModifiers_generated.h"
 #include "flash/flash_tags.h"
 
 namespace sc::flash {

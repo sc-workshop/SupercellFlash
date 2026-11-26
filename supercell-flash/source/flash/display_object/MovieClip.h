@@ -1,8 +1,8 @@
 #pragma once
 
-#include "flash/SC2/CompressedMovieClips_generated.h"
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/MovieClips_generated.h"
+#include "flash/generated/sc2/CompressedMovieClips_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/MovieClips_generated.h"
 #include "flash/display_object/DisplayObject.h"
 #include "flash/display_object/MovieClipFrame.h"
 #include "flash/types/SWFContainer.hpp"

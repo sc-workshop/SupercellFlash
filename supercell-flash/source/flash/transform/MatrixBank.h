@@ -3,9 +3,9 @@
 #include "ColorTransform.h"
 #include "Matrix2D.h"
 #include "core/io/stream.h"
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/ExternalMatrixBank_generated.h"
-#include "flash/SC2/Header_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/ExternalMatrixBank_generated.h"
+#include "flash/generated/sc2/Header_generated.h"
 #include "flash/flash_tags.h"
 #include "flash/types/SWFContainer.hpp"
 

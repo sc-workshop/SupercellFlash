@@ -2,8 +2,8 @@
 
 #include "DisplayObject.h"
 #include "ShapeDrawBitmapCommand.h"
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/Shapes_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/Shapes_generated.h"
 #include "flash/types/SWFContainer.hpp"
 
 namespace sc::flash {

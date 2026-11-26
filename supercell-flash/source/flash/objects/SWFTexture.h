@@ -7,8 +7,8 @@
 
 constexpr auto SWFTEXTURE_BLOCK_SIZE = 32;
 
-#include "flash/SC2/DataStorage_generated.h"
-#include "flash/SC2/Textures_generated.h"
+#include "flash/generated/sc2/DataStorage_generated.h"
+#include "flash/generated/sc2/Textures_generated.h"
 
 namespace sc::flash {
     class SupercellSWF;
